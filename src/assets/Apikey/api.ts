@@ -1,0 +1,1 @@
+export const GOOGLE_API_KEY = 'AIzaSyC9B5La1IH9h-I7v82B26VAFcqUCa0IlHw';
